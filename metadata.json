@@ -1,0 +1,6 @@
+{
+  "name": "المنصوري عون الله لقطع غيار تويوتا هايلوكس",
+  "description": "وجهتك الموثوقة لقطع غيار سيارات تويوتا هايلوكس في السودان — جملة وقطاعي، شحن يومي لجميع الولايات من عطبرة، فروع في عطبرة وبورتسودان والخرطوم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

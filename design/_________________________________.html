@@ -1,0 +1,608 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طقم فحمات فرامل أمامية هايلوكس — المنصوري عون الله</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="62993b5fe243d553===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F66018',
+        'brand-navy': '#0F2342',
+        'brand-orange': '#EA580C',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2342',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E3FF',
+        'light-on-primary-container': '#061B3A',
+        'light-secondary': '#C2410C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCE',
+        'light-on-secondary-container': '#370E00',
+        'light-tertiary': '#354768',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F5F3F6',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E4E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+        'dark-primary': '#B4C7EE',
+        'dark-on-primary': '#0F2342',
+        'dark-primary-container': '#1E3050',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#7F2B00',
+        'dark-on-secondary-container': '#FFDBCE',
+        'dark-tertiary': '#99ACD2',
+        'dark-on-tertiary': '#061B3A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0D1526',
+        'dark-on-background': '#E4E2E5',
+        'dark-surface': '#131D31',
+        'dark-surface-container-lowest': '#0A111F',
+        'dark-surface-container-low': '#18243B',
+        'dark-surface-container': '#1E2C47',
+        'dark-surface-container-high': '#253554',
+        'dark-surface-container-highest': '#2E4063',
+        'dark-on-surface': '#E4E2E5',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-brand-navy text-light-on-primary border-b border-light-tertiary/40">
+      <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-lg">
+          <span class="inline-flex items-center gap-gutter-xs font-body text-label-sm text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm">عطبرة – المنطقة الصناعية الجديدة – شارع السلاح الطبي</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-gutter-xs font-body text-label-sm text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-sm">شحن لجميع ولايات السودان</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md" dir="ltr">
+          <a href="tel:0119025600" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">call</span>
+            <span>0119025600</span>
+          </a>
+          <span class="text-light-outline-variant">|</span>
+          <a href="tel:0123015758" class="font-mono text-mono-md text-light-on-primary hover:text-accent transition-colors duration-state-change">
+            0123015758
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo & Name -->
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYGTziYNIhe3sM3HL9L1mzAq-PAOrjTwD_8D-lllJ6c2LfkD4X5wHikLopBUfpDvjswUNbFgVZz4FtrARoHaR2x0umeGs7wDHosiTDqH26pS7bK4weBkIlNCnKaG5_ZGzYhTJGEuSwI2xEpldi2EGlXSLndcshYq69rNlKNE2uwx6nDqrQbsvqzFv3Afa8ThOQscG_spBt6FtLZSzICGRuuBhMG4NBOiZzct00Zmjdg7zJXJZoQSqNXw" alt="شعار المنصوري عون الله لقطع غيار تويوتا هايلوكس" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded object-contain border border-light-outline-variant bg-light-surface" data-stitch-original-src="f9c3130f9a43329e===../../images/logo_al_mansory.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-lg text-light-primary leading-tight truncate" data-design-text-token="title-lg">المنصوري عون الله</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm"><span class="hidden sm:inline">Al Mansory Awn Allah • </span>قطع غيار تويوتا هايلوكس</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="#product-overview" class="font-label text-label-lg text-light-secondary border-b-2 border-light-secondary pb-1" data-design-text-token="label-lg">المنتجات</a>
+          <a href="../home/Home.html#advantages" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">من نحن</a>
+          <a href="../home/Home.html#models" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">فروعنا</a>
+          <a href="#footer-contact" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">تواصل معنا</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/249119025600" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">واتساب مباشر</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" aria-label="فتح القائمة" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-light-primary hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-page-margin py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm" aria-label="قائمة الجوال">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface py-2">الرئيسية</a>
+          <a href="#product-overview" class="font-label text-label-lg text-light-secondary py-2">المنتجات</a>
+          <a href="../home/Home.html#advantages" class="font-label text-label-lg text-light-on-surface py-2">من نحن</a>
+          <a href="../home/Home.html#models" class="font-label text-label-lg text-light-on-surface py-2">فروعنا</a>
+          <a href="#footer-contact" class="font-label text-label-lg text-light-on-surface py-2">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Breadcrumb Bar -->
+      <div class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-3 flex flex-wrap items-center gap-gutter-xs font-body text-label-sm text-light-on-surface-variant">
+          <a href="../home/Home.html" class="hover:text-light-primary transition-colors">الرئيسية</a>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          <a href="../home/Home.html#featured-products" class="hover:text-light-primary transition-colors">المنتجات</a>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          <span>قسم الفرامل</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          <span class="text-light-primary font-label">طقم فحمات فرامل أمامية هايلوكس</span>
+        </div>
+      </div>
+
+      <!-- Product Details Main Section -->
+      <section id="product-overview" class="py-10 md:py-12">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Product Image Gallery (6 columns) -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <!-- Main Image Frame -->
+            <div class="relative bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg aspect-square flex items-center justify-center overflow-hidden shadow-sm">
+              <img id="main-product-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCEv4P6j7ctnavg_4td_MXy7Umzx8nu9EnhSZPLteSnLiNjZibDFMMi3P7cn3E7nPCiQuhar2DJUvxf7GzUKxT4GuZItit3V8yhYLhilqc-PTbm0uwJ0bVqG09_DkBgqF7N2Cq1IJH9mPZboVLTWHvnRRbj3Zf7ONTxZhifYqIwHQn6HzWE5fvTjDV26ReJCEr1_W0M9Ldl2cQDcd96BGcwSsPIWu5wxcDAkUO9k_vy-JDwtbL863Df7g" alt="طقم فحمات فرامل أمامية تويوتا هايلوكس" class="w-full h-full object-contain transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="be855243586fbc02===../../images/part_brake_pads.jpg">
+
+              <!-- Availability Badge -->
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="absolute top-4 right-4 inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-success text-on-success">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">متوفر في المخزن</span>
+              </span>
+
+              <!-- Zoom Button -->
+              <button type="button" onclick="openZoomModal()" aria-label="تكبير الصورة" class="absolute bottom-4 left-4 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">zoom_in</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">تكبير الصورة</span>
+              </button>
+
+              <!-- Previous / Next Gallery Arrows -->
+              <button type="button" onclick="stepGallery(-1)" aria-label="الصورة السابقة" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+              </button>
+              <button type="button" onclick="stepGallery(1)" aria-label="الصورة التالية" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-light-surface-container border border-light-outline-variant text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+              </button>
+            </div>
+
+            <!-- Thumbnails Row -->
+            <div class="grid grid-cols-4 gap-gutter-sm">
+              <button type="button" onclick="selectGalleryImage(0)" data-thumb-index="0" aria-label="عرض الطقم الكامل" class="thumb-btn bg-light-surface rounded border-2 border-light-secondary p-2 aspect-square flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEv4P6j7ctnavg_4td_MXy7Umzx8nu9EnhSZPLteSnLiNjZibDFMMi3P7cn3E7nPCiQuhar2DJUvxf7GzUKxT4GuZItit3V8yhYLhilqc-PTbm0uwJ0bVqG09_DkBgqF7N2Cq1IJH9mPZboVLTWHvnRRbj3Zf7ONTxZhifYqIwHQn6HzWE5fvTjDV26ReJCEr1_W0M9Ldl2cQDcd96BGcwSsPIWu5wxcDAkUO9k_vy-JDwtbL863Df7g" alt="طقم فحمات كامل" class="w-full h-full object-contain" data-stitch-original-src="be855243586fbc02===../../images/part_brake_pads.jpg">
+              </button>
+              <button type="button" onclick="selectGalleryImage(1)" data-thumb-index="1" aria-label="عرض سطح الاحتكاك" class="thumb-btn bg-light-surface rounded border border-light-outline-variant hover:border-light-primary p-2 aspect-square flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvIfLUJKTF3CnEMC3z1X4kzy_jawzGhBDc5x2ykpoKRsou6LmTHTyXBUvYsOcTnVdPhIfPInBujO5XpVsAT4VaQ7DC1SKK78WA21_ByZbpZPORsBH4Ak-Jc6sPUn5wOKJZYUsvL7OtX2WdUuRW_DxKIOLgyUm5239zfrKXM2OzhgtY6zehGoCpdWooQ7AnlVjSqiZvXqhVA9pcauJxI7d1Awujh_cr1ShIEzAkRDvvaftz7zW2jwyrgdW-bOZENhA" alt="تفاصيل سطح الاحتكاك السيراميكي" class="w-full h-full object-contain" data-stitch-original-src="2d23bc00eeed7d72===../../images/part_brake_pads_angle2.jpg">
+              </button>
+              <button type="button" onclick="selectGalleryImage(2)" data-thumb-index="2" aria-label="عرض الجهة الخلفية ورقم القطعة" class="thumb-btn bg-light-surface rounded border border-light-outline-variant hover:border-light-primary p-2 aspect-square flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCt7K449nx8x0rfJORFgoV7ZwNyVmD_ZLTQ3kAH5y97A7RoLLYXRwQro99DG1O1fnV7OffkDxdWBl5vSMINhymj1Ojbd1YbkZVxNWM1EXLgNq3jEdf9c_MHZVxhHCpEp3iNAfeZhnNlg3RQQQ-cisfFuc3GX8AqhgMXF41g9143La2zxVozjCJAWlgCmQSjCKqk3uWhP2GmOObrmUyfnsE32WwhkInf7JOLnyZb0KoEY4wMB9K4sTDqzwkZGWqTrK0" alt="اللوح الخلفي المختوم برقم OEM" class="w-full h-full object-contain" data-stitch-original-src="9120c86541851d0e===../../images/part_brake_pads_angle3.jpg">
+              </button>
+              <button type="button" onclick="selectGalleryImage(3)" data-thumb-index="3" aria-label="عرض العبوة الأصلية" class="thumb-btn bg-light-surface rounded border border-light-outline-variant hover:border-light-primary p-2 aspect-square flex items-center justify-center overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCe-kwyfAICPyomXTpnKFIpnOf1NadM5OivMAEyWi8aGfHQuXFlSx-FRJHNf4ABL2rizS2Mebi2GXtEyNAyzl4hRSy8DEg38-AkmyB34DYUDLOUOjfNJU1WjYfLg1FXXtCatmnSB3Gg0WLqnSuwz6-LTYQVXozcmO5w1yaEXzIRqP_l_0gHMASaw_GU_5M_8SASn9j8uLnk37pTvAu7pNgLCDgVEYvD02lO3IBEf2Npg6fHPFgRnczHTTDXoyo" alt="عبوة تويوتا الأصلية مع الفحمات" class="w-full h-full object-contain" data-stitch-original-src="b3d579357cbbb45e===../../images/part_brake_pads_box.jpg">
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Information & Actions (6 columns) -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <!-- Header Info Card -->
+            <div class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span class="px-gutter-sm py-1 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                  قسم الفرامل • أصلي ياباني (Toyota Genuine)
+                </span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant bg-light-surface-container px-gutter-sm py-1 rounded" dir="ltr" data-design-text-token="mono-md">
+                  OEM: 04465-0K240
+                </span>
+              </div>
+
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+                طقم فحمات فرامل أمامية تويوتا هايلوكس
+              </h1>
+
+              <!-- Price & Wholesale/Retail Strip -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md py-3 border-y border-light-outline-variant">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">48,500 ج.س</span>
+                  <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">سعر القطاعي</span>
+                </div>
+                <span class="inline-flex items-center gap-gutter-xs font-body text-label-sm text-light-primary">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">inventory</span>
+                  <span>متوفر أسعار خاصة للجملة والورش</span>
+                </span>
+              </div>
+
+              <!-- Short Description -->
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">وصف القطعة</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  طقم فحمات فرامل أمامية (4 قطع) مصمم خصيصاً لتحمل الحرارة العالية والطرق الوعرة في السودان. يوفر قوة كبح فورية وثابتة مع عمر افتراضي طويل وبدون إصدار أصوات أو غبار زائد على الهوبات.
+                </p>
+              </div>
+
+              <!-- Compatible Models -->
+              <div class="flex flex-col gap-gutter-sm bg-light-surface-container-low rounded p-gutter-md border border-light-outline-variant">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">directions_car</span>
+                  <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">الموديلات المتوافقة مع القطعة</h2>
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs font-body text-body-md text-light-on-surface">
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check</span>
+                    <span>تويوتا هايلوكس ريفو (2016 – 2024)</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check</span>
+                    <span>تويوتا هايلوكس روكو (2020 – 2024)</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check</span>
+                    <span>دفع رباعي (4WD) ودفع خلفي (2WD)</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check</span>
+                    <span>محركات الديزل (1GD / 2GD) والبنزين (2TR)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Primary WhatsApp Order CTA & Phone -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-2">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://wa.me/249119025600?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D9%81%D8%AD%D9%85%D8%A7%D8%AA%20%D9%81%D8%B1%D8%A7%D9%85%D9%84%20%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9%20%D9%87%D8%A7%D9%8A%D9%84%D9%88%D9%83%D8%B3%20(04465-0K240)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">طلب المنتج عبر واتساب</span>
+                </a>
+
+                <a href="tel:0119025600" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-light-outline-variant bg-light-surface text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">اتصال مباشر</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Additional Info & Specifications Card -->
+            <div class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <h2 class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">معلومات إضافية ومواصفات القطعة</h2>
+              <dl class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <div class="flex flex-col p-gutter-sm rounded bg-light-surface-container-low">
+                  <dt class="font-body text-label-sm text-light-on-surface-variant">رقم القطعة (OEM)</dt>
+                  <dd class="font-mono text-mono-md text-light-primary text-right" dir="ltr">04465-0K240 / 04465-0K360</dd>
+                </div>
+                <div class="flex flex-col p-gutter-sm rounded bg-light-surface-container-low">
+                  <dt class="font-body text-label-sm text-light-on-surface-variant">بلد المنشأ</dt>
+                  <dd class="font-title text-title-md text-light-primary">اليابان (Toyota Motor Corp)</dd>
+                </div>
+                <div class="flex flex-col p-gutter-sm rounded bg-light-surface-container-low">
+                  <dt class="font-body text-label-sm text-light-on-surface-variant">نوع البيع</dt>
+                  <dd class="font-title text-title-md text-light-primary">جملة وقطاعي</dd>
+                </div>
+                <div class="flex flex-col p-gutter-sm rounded bg-light-surface-container-low">
+                  <dt class="font-body text-label-sm text-light-on-surface-variant">الشحن والتوصيل</dt>
+                  <dd class="font-title text-title-md text-light-primary">شحن يومي لجميع ولايات السودان</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Parts Section -->
+      <section class="bg-light-surface-container py-12 border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">قطع غيار قد تهمك</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">أصناف أخرى متوافقة مع تويوتا هايلوكس في مخازننا.</p>
+            </div>
+            <a href="../home/Home.html#featured-products" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">
+              <span>العودة للمنتجات</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Related 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+              <div class="relative bg-light-surface p-gutter-md flex items-center justify-center aspect-square border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZA-OgZ_e-78qVgg0G94_tGr0bO7etR0vzk0o1X2LhjYoWBng68tGbaWTNTbHqdVtTExu_CMD5mQI-9Ecxl9UVKaYkOAXBHW_fNxn9Cy9GggBMqo6_YvMsC5ZTeltAI4zesDlp_0oxKn_qGYgn468bG-AohajwECF7Ywn-nmtcsicsbEwgDJi69AUAD4Sojxs7Ko-HlRCKbjhJI_NDNHBOyN3ns0ei0TzbEowB9KpsNfNw2eNIYRdhWw" alt="طقم فلتر زيت وهواء هايلوكس" class="w-full h-full object-contain" data-stitch-original-src="25c178104bfd75f9===../../images/part_oil_filter.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-body text-label-sm" data-design-text-token="label-sm">متوفر</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span class="font-mono text-mono-md text-light-on-surface-variant" dir="ltr" data-design-text-token="mono-md">90915-YZZD2</span>
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">طقم فلتر زيت وهواء تويوتا هايلوكس</h3>
+                <p class="font-headline text-title-lg text-light-secondary tabular-nums mt-auto pt-2" data-design-text-token="title-lg">22,000 ج.س</p>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md">
+                <a href="ProductDetails.html" class="block w-full text-center py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">عرض التفاصيل</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Related 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+              <div class="relative bg-light-surface p-gutter-md flex items-center justify-center aspect-square border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxZ4BlRIgwvPggjehxzgzoqMHcWTPN5JNFBLjw9q1qB4oMBgB-sLvfmUg8aN7j1pRFdGgR87S-vQGECIEpajZ7Tbj749a9_JZ9er5VNKInkEyjpUyaO_pw-E2MmuRGlriuZqjPRoiJWDVX7I24O-IgVVC6HrzM0317zcUE-zZk9Ts-VQbCDxQpiZpQ8zERjOv17eYGFg9vc0Wv8_3NFEI9tPdFNsC2dqU5Qxr0thUdAjENtX8nkriAFK6osYo" alt="طقم مساعدات أمامية هايلوكس" class="w-full h-full object-contain" data-stitch-original-src="6965404a96c90d75===../../images/part_shock_absorber.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-body text-label-sm" data-design-text-token="label-sm">متوفر</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span class="font-mono text-mono-md text-light-on-surface-variant" dir="ltr" data-design-text-token="mono-md">48510-09Z80</span>
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">طقم مساعدات أمامية للخدمة الشاقة</h3>
+                <p class="font-headline text-title-lg text-light-secondary tabular-nums mt-auto pt-2" data-design-text-token="title-lg">135,000 ج.س</p>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md">
+                <a href="ProductDetails.html" class="block w-full text-center py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">عرض التفاصيل</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Related 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+              <div class="relative bg-light-surface p-gutter-md flex items-center justify-center aspect-square border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoUC3-Lk3bmPvhSswGhbSzpPuW9PL4JnpGaIRMmwqr6UzQU37bs7Ox9pIgzXiwmPAdF6sigvOvj_xA3ZSvRNyGt3OFooVg7DPfk7UFivxERemql5hIRIjvEdAbcHfwyJNOqmq84TnukgKpQT0FmfjeEI46n1h8uiKjEtx-DqfAveaKxzkyRgJ5gjeEIMqYl_Ls_Ql6Meh8qNLEYdcZeFYqaTNrLMkXWCoCYSmaU2qUs5cBkhzPf7KR" alt="فانوس إضاءة أمامي LED هايلوكس" class="w-full h-full object-contain" data-stitch-original-src="d6a0d59f2b2f18d7===../../images/part_headlight.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-body text-label-sm" data-design-text-token="label-sm">متوفر</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span class="font-mono text-mono-md text-light-on-surface-variant" dir="ltr" data-design-text-token="mono-md">81110-0K691</span>
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">فانوس إضاءة أمامي LED هايلوكس ريفو</h3>
+                <p class="font-headline text-title-lg text-light-secondary tabular-nums mt-auto pt-2" data-design-text-token="title-lg">240,000 ج.س</p>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md">
+                <a href="ProductDetails.html" class="block w-full text-center py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">عرض التفاصيل</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Related 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+              <div class="relative bg-light-surface p-gutter-md flex items-center justify-center aspect-square border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHS-iJoHIpEzYwTKEQu2fNU1SVlqTkzPDKXMAESgi-mZd96U1uIjQhXETgJD00ziKBj46v5Z3HJilHQD8dkj9AgFBv8UXA35n3xBjTTyIf5PgqZ0yOdVl3FTDXWG45385UPptcGqgmesU0eTHqjarM90efrxAkysYkxsy4z0GavXEFwhPGo3-Pj-O9m0nLhY9Ft35gi-OZYi3U8FRgzApJVAfXT1627T4L3d72IP7Dq7ORtNhRP8s61Q" alt="طقم كلتش هايلوكس ديزل" class="w-full h-full object-contain" data-stitch-original-src="0e70d4494c006ebc===../../images/part_clutch_kit.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-0.5 rounded-full bg-success text-on-success font-body text-label-sm" data-design-text-token="label-sm">متوفر</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <span class="font-mono text-mono-md text-light-on-surface-variant" dir="ltr" data-design-text-token="mono-md">31250-0K204</span>
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">طقم كلتش (صحن وديسك) هايلوكس 2KD</h3>
+                <p class="font-headline text-title-lg text-light-secondary tabular-nums mt-auto pt-2" data-design-text-token="title-lg">185,000 ج.س</p>
+              </div>
+              <footer class="px-gutter-md pb-gutter-md">
+                <a href="ProductDetails.html" class="block w-full text-center py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">عرض التفاصيل</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer id="footer-contact" class="bg-brand-navy text-light-on-primary pt-12 pb-8 border-t-4 border-brand-orange">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-10 border-b border-light-tertiary/40">
+        <!-- Brand Column -->
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYGTziYNIhe3sM3HL9L1mzAq-PAOrjTwD_8D-lllJ6c2LfkD4X5wHikLopBUfpDvjswUNbFgVZz4FtrARoHaR2x0umeGs7wDHosiTDqH26pS7bK4weBkIlNCnKaG5_ZGzYhTJGEuSwI2xEpldi2EGlXSLndcshYq69rNlKNE2uwx6nDqrQbsvqzFv3Afa8ThOQscG_spBt6FtLZSzICGRuuBhMG4NBOiZzct00Zmjdg7zJXJZoQSqNXw" alt="شعار المنصوري عون الله" class="w-14 h-14 rounded object-contain bg-light-surface p-1" data-stitch-original-src="f9c3130f9a43329e===../../images/logo_al_mansory.jpg">
+            <div>
+              <h3 class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">المنصوري عون الله</h3>
+              <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Al Mansory Awn Allah</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            وجهتك الموثوقة لقطع غيار سيارات تويوتا هايلوكس في السودان — خبرة ميدانية، أصناف أصلية وبديلة مضمونة، وخدمة جملة وقطاعي مع شحن لجميع الولايات.
+          </p>
+        </div>
+
+        <!-- Pages Links -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h4 class="font-headline text-title-md text-light-on-primary mb-1" data-design-text-token="title-md">روابط سريعة</h4>
+          <a href="../home/Home.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">الرئيسية</a>
+          <a href="../home/Home.html#featured-products" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">المنتجات</a>
+          <a href="../home/Home.html#advantages" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">من نحن</a>
+          <a href="../home/Home.html#models" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">فروعنا</a>
+          <a href="#footer-contact" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">تواصل معنا</a>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h4 class="font-headline text-title-md text-light-on-primary mb-1" data-design-text-token="title-md">بيانات التواصل</h4>
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-orange mt-0.5" aria-hidden="true">location_on</span>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-balance" data-design-text-token="body-md">
+              عطبرة – المنطقة الصناعية الجديدة – شارع السلاح الطبي
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-orange" aria-hidden="true">call</span>
+            <div class="flex items-center gap-gutter-sm font-mono text-mono-md text-light-on-primary" dir="ltr">
+              <a href="tel:0119025600" class="hover:text-accent">0119025600</a>
+              <span>–</span>
+              <a href="tel:0123015758" class="hover:text-accent">0123015758</a>
+            </div>
+          </div>
+          <div class="pt-2">
+            <a href="https://wa.me/249119025600" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">تواصل معنا عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-page-margin pt-6 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+          © 2026 المنصوري عون الله لقطع غيار تويوتا هايلوكس. جميع الحقوق محفوظة.
+        </p>
+        <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+          عطبرة، السودان
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Zoom Lightbox Modal -->
+  <div id="zoom-modal" class="hidden fixed inset-0 z-50 bg-brand-navy/90 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-label="عرض مكبر لصورة القطعة">
+    <div class="relative bg-light-surface rounded-md max-w-2xl w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <h3 class="font-headline text-title-lg text-light-primary">معاينة مكبرة للقطعة</h3>
+        <button type="button" onclick="closeZoomModal()" aria-label="إغلاق" class="w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="aspect-square bg-light-surface flex items-center justify-center overflow-hidden">
+        <img id="zoom-modal-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCEv4P6j7ctnavg_4td_MXy7Umzx8nu9EnhSZPLteSnLiNjZibDFMMi3P7cn3E7nPCiQuhar2DJUvxf7GzUKxT4GuZItit3V8yhYLhilqc-PTbm0uwJ0bVqG09_DkBgqF7N2Cq1IJH9mPZboVLTWHvnRRbj3Zf7ONTxZhifYqIwHQn6HzWE5fvTjDV26ReJCEr1_W0M9Ldl2cQDcd96BGcwSsPIWu5wxcDAkUO9k_vy-JDwtbL863Df7g" alt="صورة مكبرة للقطعة" class="w-full h-full object-contain scale-110" data-stitch-original-src="be855243586fbc02===../../images/part_brake_pads.jpg">
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="be855243586fbc02===../../images/part_brake_pads.jpg|||2d23bc00eeed7d72===../../images/part_brake_pads_angle2.jpg|||9120c86541851d0e===../../images/part_brake_pads_angle3.jpg|||b3d579357cbbb45e===../../images/part_brake_pads_box.jpg">
+    const galleryImages = [
+      { src: "https://lh3.googleusercontent.com/aida/ALJJyrCEv4P6j7ctnavg_4td_MXy7Umzx8nu9EnhSZPLteSnLiNjZibDFMMi3P7cn3E7nPCiQuhar2DJUvxf7GzUKxT4GuZItit3V8yhYLhilqc-PTbm0uwJ0bVqG09_DkBgqF7N2Cq1IJH9mPZboVLTWHvnRRbj3Zf7ONTxZhifYqIwHQn6HzWE5fvTjDV26ReJCEr1_W0M9Ldl2cQDcd96BGcwSsPIWu5wxcDAkUO9k_vy-JDwtbL863Df7g", alt: "طقم فحمات فرامل أمامية تويوتا هايلوكس" },
+      { src: "https://lh3.googleusercontent.com/aida/ALJJyrBvIfLUJKTF3CnEMC3z1X4kzy_jawzGhBDc5x2ykpoKRsou6LmTHTyXBUvYsOcTnVdPhIfPInBujO5XpVsAT4VaQ7DC1SKK78WA21_ByZbpZPORsBH4Ak-Jc6sPUn5wOKJZYUsvL7OtX2WdUuRW_DxKIOLgyUm5239zfrKXM2OzhgtY6zehGoCpdWooQ7AnlVjSqiZvXqhVA9pcauJxI7d1Awujh_cr1ShIEzAkRDvvaftz7zW2jwyrgdW-bOZENhA", alt: "تفاصيل سطح الاحتكاك السيراميكي" },
+      { src: "https://lh3.googleusercontent.com/aida/ALJJyrCt7K449nx8x0rfJORFgoV7ZwNyVmD_ZLTQ3kAH5y97A7RoLLYXRwQro99DG1O1fnV7OffkDxdWBl5vSMINhymj1Ojbd1YbkZVxNWM1EXLgNq3jEdf9c_MHZVxhHCpEp3iNAfeZhnNlg3RQQQ-cisfFuc3GX8AqhgMXF41g9143La2zxVozjCJAWlgCmQSjCKqk3uWhP2GmOObrmUyfnsE32WwhkInf7JOLnyZb0KoEY4wMB9K4sTDqzwkZGWqTrK0", alt: "اللوح الخلفي المختوم برقم OEM" },
+      { src: "https://lh3.googleusercontent.com/aida/ALJJyrCe-kwyfAICPyomXTpnKFIpnOf1NadM5OivMAEyWi8aGfHQuXFlSx-FRJHNf4ABL2rizS2Mebi2GXtEyNAyzl4hRSy8DEg38-AkmyB34DYUDLOUOjfNJU1WjYfLg1FXXtCatmnSB3Gg0WLqnSuwz6-LTYQVXozcmO5w1yaEXzIRqP_l_0gHMASaw_GU_5M_8SASn9j8uLnk37pTvAu7pNgLCDgVEYvD02lO3IBEf2Npg6fHPFgRnczHTTDXoyo", alt: "عبوة تويوتا الأصلية مع الفحمات" }
+    ];
+    let currentGalleryIndex = 0;
+
+    function selectGalleryImage(index) {
+      currentGalleryIndex = index;
+      const mainImg = document.getElementById('main-product-image');
+      const modalImg = document.getElementById('zoom-modal-image');
+      mainImg.src = galleryImages[index].src;
+      mainImg.alt = galleryImages[index].alt;
+      modalImg.src = galleryImages[index].src;
+
+      document.querySelectorAll('.thumb-btn').forEach((btn, idx) => {
+        if (idx === index) {
+          btn.classList.remove('border', 'border-light-outline-variant');
+          btn.classList.add('border-2', 'border-light-secondary');
+        } else {
+          btn.classList.remove('border-2', 'border-light-secondary');
+          btn.classList.add('border', 'border-light-outline-variant');
+        }
+      });
+    }
+
+    function stepGallery(delta) {
+      const nextIndex = (currentGalleryIndex + delta + galleryImages.length) % galleryImages.length;
+      selectGalleryImage(nextIndex);
+    }
+
+    function openZoomModal() {
+      document.getElementById('zoom-modal').classList.remove('hidden');
+    }
+
+    function closeZoomModal() {
+      document.getElementById('zoom-modal').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>

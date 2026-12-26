@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا — المنصوري عون الله لقطع غيار تويوتا هايلوكس</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="62993b5fe243d553===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F66018',
+        'brand-navy': '#0F2342',
+        'brand-orange': '#EA580C',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2342',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E3FF',
+        'light-on-primary-container': '#061B3A',
+        'light-secondary': '#C2410C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCE',
+        'light-on-secondary-container': '#370E00',
+        'light-tertiary': '#354768',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F5F3F6',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E4E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+        'dark-primary': '#B4C7EE',
+        'dark-on-primary': '#0F2342',
+        'dark-primary-container': '#1E3050',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#7F2B00',
+        'dark-on-secondary-container': '#FFDBCE',
+        'dark-tertiary': '#99ACD2',
+        'dark-on-tertiary': '#061B3A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0D1526',
+        'dark-on-background': '#E4E2E5',
+        'dark-surface': '#131D31',
+        'dark-surface-container-lowest': '#0A111F',
+        'dark-surface-container-low': '#18243B',
+        'dark-surface-container': '#1E2C47',
+        'dark-surface-container-high': '#253554',
+        'dark-surface-container-highest': '#2E4063',
+        'dark-on-surface': '#E4E2E5',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-brand-navy text-light-on-primary border-b border-light-tertiary/40">
+      <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-lg">
+          <span class="inline-flex items-center gap-gutter-xs font-body text-label-sm text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm">عطبرة – المنطقة الصناعية الجديدة – شارع السلاح الطبي</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-gutter-xs font-body text-label-sm text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-sm">شحن لجميع ولايات السودان</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md" dir="ltr">
+          <a href="tel:0119025600" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-brand-orange" aria-hidden="true">call</span>
+            <span>0119025600</span>
+          </a>
+          <span class="text-light-outline-variant">|</span>
+          <a href="tel:0123015758" class="font-mono text-mono-md text-light-on-primary hover:text-accent transition-colors duration-state-change">
+            0123015758
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo & Name -->
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm sm:gap-gutter-md min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYGTziYNIhe3sM3HL9L1mzAq-PAOrjTwD_8D-lllJ6c2LfkD4X5wHikLopBUfpDvjswUNbFgVZz4FtrARoHaR2x0umeGs7wDHosiTDqH26pS7bK4weBkIlNCnKaG5_ZGzYhTJGEuSwI2xEpldi2EGlXSLndcshYq69rNlKNE2uwx6nDqrQbsvqzFv3Afa8ThOQscG_spBt6FtLZSzICGRuuBhMG4NBOiZzct00Zmjdg7zJXJZoQSqNXw" alt="شعار المنصوري عون الله لقطع غيار تويوتا هايلوكس" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded object-contain border border-light-outline-variant bg-light-surface" data-stitch-original-src="f9c3130f9a43329e===../../images/logo_al_mansory.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-lg text-light-primary leading-tight truncate" data-design-text-token="title-lg">المنصوري عون الله</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm"><span class="hidden sm:inline">Al Mansory Awn Allah • </span>قطع غيار تويوتا هايلوكس</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../home/Home.html#featured-products" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">المنتجات</a>
+          <a href="../about/About.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">من نحن</a>
+          <a href="../branches/Branches.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pb-1" data-design-text-token="label-lg">فروعنا</a>
+          <a href="#contact-section" class="font-label text-label-lg text-light-secondary border-b-2 border-light-secondary pb-1" data-design-text-token="label-lg">تواصل معنا</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/249119025600" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">واتساب مباشر</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" aria-label="فتح القائمة" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-light-primary hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-page-margin py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm" aria-label="قائمة الجوال">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface py-2">الرئيسية</a>
+          <a href="../home/Home.html#featured-products" class="font-label text-label-lg text-light-on-surface py-2">المنتجات</a>
+          <a href="../about/About.html" class="font-label text-label-lg text-light-on-surface py-2">من نحن</a>
+          <a href="../branches/Branches.html" class="font-label text-label-lg text-light-on-surface py-2">فروعنا</a>
+          <a href="#contact-section" class="font-label text-label-lg text-light-secondary py-2">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Banner -->
+      <section class="bg-brand-navy text-light-on-primary py-12 md:py-16 border-b-4 border-brand-orange">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-sm">
+          <div>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-secondary text-light-on-secondary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">خدمة سريعة للقطاعي والجملة</span>
+            </span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+            تواصل معنا
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface max-w-2xl text-pretty" data-design-text-token="body-lg">
+            هل تبحث عن قطعة معينة لسيارتك الهايلوكس أو ترغب في تسعيرة جملة؟ تواصل معنا مباشرة عبر الهاتف أو واتساب أو أرسل استفسارك الآن.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Contact Grid -->
+      <section id="contact-section" class="py-12 md:py-14">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Right Column: Contact Details & Direct Channels (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+            <!-- Direct WhatsApp & Phone Card -->
+            <div class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+              <h2 class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">أرقام الهاتف والواتساب</h2>
+
+              <!-- Phone 1 & 2 -->
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="tel:0119025600" class="flex items-center justify-between p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary transition-colors">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-body text-label-sm text-light-on-surface-variant">المبيعات وخدمة العملاء</span>
+                      <span class="font-mono text-title-md text-light-primary tabular-nums" dir="ltr">0119025600</span>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary">اتصال الآن</span>
+                </a>
+
+                <a href="tel:0123015758" class="flex items-center justify-between p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary transition-colors">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-body text-label-sm text-light-on-surface-variant">طلبات الجملة والشحن للولايات</span>
+                      <span class="font-mono text-title-md text-light-primary tabular-nums" dir="ltr">0123015758</span>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary">اتصال الآن</span>
+                </a>
+              </div>
+
+              <!-- Direct WhatsApp CTA -->
+              <a href="https://wa.me/249119025600" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">تواصل معنا عبر واتساب مباشر</span>
+              </a>
+            </div>
+
+            <!-- Address & Location Card -->
+            <div class="bg-light-surface rounded-md border border-light-outline-variant overflow-hidden shadow-sm">
+              <div class="h-44 bg-light-surface-container border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCThihb_Q9jBXoS6eARHiEYmqIC5Hwjm-eIh3xQKi4DPdc8EnFx6Whj_6V1L57z6BTFWUtQw7_waocjlL2n28TwERh-FLtc1jyEhiOB4KWkxo4yWsmUG7IR6kJstyXWg0HckfzIGhiJPTV8x-ki1HmDX6trb022So6WCkQ1MJl_v12F1SIEuF0dg2g9aIB21BXAkI2rJNbBxg3LUBTs33RYdQli0Rh6bXEL_z_GJfEaE3COAHeavPeMsg7I_Q" alt="موقع المنصوري عون الله في عطبرة المنطقة الصناعية الجديدة" class="w-full h-full object-cover" data-stitch-original-src="4e283b40b218d05d===../../images/store_front_atbara.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">العنوان الرئيسي</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                      عطبرة – المنطقة الصناعية الجديدة – شارع السلاح الطبي
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-gutter-sm pt-2 border-t border-light-outline-variant text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">schedule</span>
+                  <span class="font-body text-label-sm">السبت – الخميس: 8:00 صباحاً – 6:00 مساءً</span>
+                </div>
+                <a href="../branches/Branches.html" class="mt-1 inline-flex items-center justify-center gap-gutter-xs py-2.5 px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:bg-light-surface-container transition-colors">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">عرض جميع الفروع</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Left Column: Inquiry & Part Request Form (7 cols) -->
+          <div class="lg:col-span-7">
+            <div class="bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">استفسار أو طلب قطعة غيار</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  أدخل بياناتك ورقم أو اسم القطعة المطلوبة وسيرد عليك فريقنا بالتوفر والسعر فوراً.
+                </p>
+              </div>
+
+              <form id="contact-form" onsubmit="handleContactSubmit(event)" class="flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="customer-name" class="font-label text-label-lg text-light-primary">الاسم الكامل</label>
+                    <input id="customer-name" type="text" required placeholder="مثال: محمد أحمد عثمان" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="customer-phone" class="font-label text-label-lg text-light-primary">رقم الهاتف / واتساب</label>
+                    <input id="customer-phone" type="tel" required dir="ltr" placeholder="09xxxxxxxx / 01xxxxxxxx" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-mono text-mono-md text-light-on-surface text-right focus:border-light-primary focus:ring-0">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="customer-city" class="font-label text-label-lg text-light-primary">الولاية / المدينة</label>
+                    <select id="customer-city" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                      <option value="عطبرة / نهر النيل">عطبرة / نهر النيل</option>
+                      <option value="الخرطوم">الخرطوم</option>
+                      <option value="بورتسودان / البحر الأحمر">بورتسودان / البحر الأحمر</option>
+                      <option value="ود مدني / الجزيرة">ود مدني / الجزيرة</option>
+                      <option value="دنقلا / الشمالية">دنقلا / الشمالية</option>
+                      <option value="كسلا / القضارف">كسلا / القضارف</option>
+                      <option value="الأبيض / كردفان">الأبيض / كردفان</option>
+                      <option value="ولاية أخرى">ولاية أخرى</option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="hilux-model" class="font-label text-label-lg text-light-primary">موديل تويوتا هايلوكس</label>
+                    <select id="hilux-model" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                      <option value="هايلوكس ريفو / روكو (2016 - 2024)">هايلوكس ريفو / روكو (2016 - 2024)</option>
+                      <option value="هايلوكس فيقو (2005 - 2015)">هايلوكس فيقو (2005 - 2015)</option>
+                      <option value="هايلوكس (1998 - 2004)">هايلوكس (1998 - 2004)</option>
+                      <option value="هايلوكس كلاسيك (1989 - 1997)">هايلوكس كلاسيك (1989 - 1997)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-primary">نوع الطلب</span>
+                  <div class="flex flex-wrap items-center gap-gutter-md">
+                    <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                      <input type="radio" name="order_type" value="قطاعي" checked class="text-light-secondary focus:ring-light-secondary">
+                      <span class="font-body text-body-md text-light-on-surface">قطاعي (للسيارة الشخصية)</span>
+                    </label>
+                    <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                      <input type="radio" name="order_type" value="جملة" class="text-light-secondary focus:ring-light-secondary">
+                      <span class="font-body text-body-md text-light-on-surface">جملة (للتجار والورش)</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="part-details" class="font-label text-label-lg text-light-primary">اسم القطعة المطلوبة أو رقمها (OEM)</label>
+                  <textarea id="part-details" rows="4" required placeholder="اكتب اسم القطعة أو رقمها الأصلي أو رقم الشاصيه للمطابقة الدقيقة..." class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+                </div>
+
+                <div id="form-feedback" class="hidden rounded p-gutter-md bg-light-primary-container text-light-on-primary-container font-body text-body-md">
+                  تم استلام استفسارك بنجاح! سيتواصل معك فريق المنصوري عون الله في أقرب وقت.
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-2">
+                  <button type="button" onclick="sendViaWhatsApp()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">إرسال الطلب عبر واتساب</span>
+                  </button>
+
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-brand-navy/90 transition-colors">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">إرسال الرسالة</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer id="footer-contact" class="bg-brand-navy text-light-on-primary pt-12 pb-8 border-t-4 border-brand-orange">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-10 border-b border-light-tertiary/40">
+        <!-- Brand Column -->
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYGTziYNIhe3sM3HL9L1mzAq-PAOrjTwD_8D-lllJ6c2LfkD4X5wHikLopBUfpDvjswUNbFgVZz4FtrARoHaR2x0umeGs7wDHosiTDqH26pS7bK4weBkIlNCnKaG5_ZGzYhTJGEuSwI2xEpldi2EGlXSLndcshYq69rNlKNE2uwx6nDqrQbsvqzFv3Afa8ThOQscG_spBt6FtLZSzICGRuuBhMG4NBOiZzct00Zmjdg7zJXJZoQSqNXw" alt="شعار المنصوري عون الله" class="w-14 h-14 rounded object-contain bg-light-surface p-1" data-stitch-original-src="f9c3130f9a43329e===../../images/logo_al_mansory.jpg">
+            <div>
+              <h3 class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">المنصوري عون الله</h3>
+              <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Al Mansory Awn Allah</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            وجهتك الموثوقة لقطع غيار سيارات تويوتا هايلوكس في السودان — خبرة ميدانية، أصناف أصلية وبديلة مضمونة، وخدمة جملة وقطاعي مع شحن لجميع الولايات.
+          </p>
+        </div>
+
+        <!-- Pages Links -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h4 class="font-headline text-title-md text-light-on-primary mb-1" data-design-text-token="title-md">روابط سريعة</h4>
+          <a href="../home/Home.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">الرئيسية</a>
+          <a href="../home/Home.html#featured-products" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">المنتجات</a>
+          <a href="../about/About.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">من نحن</a>
+          <a href="../branches/Branches.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">فروعنا</a>
+          <a href="#contact-section" class="font-body text-body-md text-dark-on-surface-variant hover:text-accent transition-colors">تواصل معنا</a>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h4 class="font-headline text-title-md text-light-on-primary mb-1" data-design-text-token="title-md">بيانات التواصل</h4>
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-orange mt-0.5" aria-hidden="true">location_on</span>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-balance" data-design-text-token="body-md">
+              عطبرة – المنطقة الصناعية الجديدة – شارع السلاح الطبي
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-orange" aria-hidden="true">call</span>
+            <div class="flex items-center gap-gutter-sm font-mono text-mono-md text-light-on-primary" dir="ltr">
+              <a href="tel:0119025600" class="hover:text-accent">0119025600</a>
+              <span>–</span>
+              <a href="tel:0123015758" class="hover:text-accent">0123015758</a>
+            </div>
+          </div>
+          <div class="pt-2">
+            <a href="https://wa.me/249119025600" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">تواصل معنا عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-page-margin pt-6 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+          © 2026 المنصوري عون الله لقطع غيار تويوتا هايلوكس. جميع الحقوق محفوظة.
+        </p>
+        <p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+          عطبرة، السودان
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      document.getElementById('form-feedback').classList.remove('hidden');
+    }
+
+    function sendViaWhatsApp() {
+      const name = document.getElementById('customer-name').value || 'عميل';
+      const city = document.getElementById('customer-city').value;
+      const model = document.getElementById('hilux-model').value;
+      const details = document.getElementById('part-details').value || 'استفسار عن قطعة غيار';
+      const orderType = document.querySelector('input[name="order_type"]:checked')?.value || 'قطاعي';
+      const msg = encodeURIComponent(
+        `السلام عليكم، أنا ${name} من ${city}.\nنوع الطلب: ${orderType}\nالموديل: ${model}\nالقطعة المطلوبة: ${details}`
+      );
+      window.open(`https://wa.me/249119025600?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+
+
+</body></html>
